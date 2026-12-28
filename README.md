@@ -51,6 +51,14 @@ Trabalho com sistemas web corporativos e migração de sistemas legados para a w
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
+### IA e método
+
+![Spec-Driven Development](https://img.shields.io/badge/Spec--Driven%20Development-1F2937?style=flat-square)
+![Orquestração de agentes](https://img.shields.io/badge/Orquestra%C3%A7%C3%A3o%20de%20agentes-1F2937?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-1F2937?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Engenharia de prompts](https://img.shields.io/badge/Engenharia%20de%20prompts-1F2937?style=flat-square)
+
 ### Contribuições
 
 <div align="center">
